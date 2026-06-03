@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Assessoria Alpha — Marketing para Restaurantes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     STICKY NAV
+════════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo">
+      <img src="" data-asset="logoFull" alt="Alpha Assessoria" class="nav__logo-img" width="160" height="44"/>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#como-funciona">Como funciona</a></li>
+      <li><a href="#clientes">Clientes</a></li>
+      <li><a href="#depoimentos">Cases</a></li>
+    </ul>
+    <a href="#formulario" class="btn btn--nav">Quero crescer</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__mobile" id="mobileMenu">
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#clientes">Clientes</a>
+    <a href="#depoimentos">Cases</a>
+    <a href="#formulario" class="btn btn--gold">Quero crescer</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════
+     HERO — SPLIT SCREEN
+════════════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero__bg-grid"></div>
+  <div class="hero__glow hero__glow--1"></div>
+  <div class="hero__glow hero__glow--2"></div>
+
+  <div class="hero__inner">
+    <!-- LEFT -->
+    <div class="hero__content" data-reveal>
+      <div class="badge" data-delay="0">
+        <img src="" data-asset="logoMark" alt="" class="badge__icon" width="18" height="18"/>
+        Maior assessoria gastronômica da América Latina
+      </div>
+
+      <h1 class="hero__headline" data-delay="1">
+        Seu restaurante<br/>
+        como uma<br/>
+        <em class="text-gold">máquina<br/>de vendas.</em>
+      </h1>
+
+      <p class="hero__sub" data-delay="2">
+        Transformamos restaurantes em negócios previsíveis — sem depender do iFood, sem improvisar em marketing.
+      </p>
+
+      <div class="hero__ctas" data-delay="3">
+        <a href="#como-funciona" class="btn btn--gold btn--lg">
+          Ver como funciona
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#formulario" class="btn btn--ghost btn--lg">Agendar reunião</a>
+      </div>
+
+      <div class="hero__proof" data-delay="4">
+        <div class="hero__proof-item">
+          <strong class="counter" data-target="600">0</strong>
+          <span>clientes ativos</span>
+        </div>
+        <div class="hero__proof-divider"></div>
+        <div class="hero__proof-item">
+          <strong><span class="counter" data-target="500">0</span>M+</strong>
+          <span>em vendas geradas</span>
+        </div>
+        <div class="hero__proof-divider"></div>
+        <div class="hero__proof-item">
+          <strong>5<span>+</span></strong>
+          <span>anos de mercado</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT — Visual Card -->
+    <div class="hero__visual" data-reveal data-delay="2">
+      <div class="hero__card">
+        <div class="hero__card-header">
+          <span class="status-dot"></span>
+          <span class="hero__card-label">Faturamento mensal</span>
+          <span class="hero__card-badge">+38% este mês</span>
+        </div>
+        <div class="hero__chart">
+          <div class="chart__bars">
+            <div class="chart__bar" style="--h:45%;--delay:0s"></div>
+            <div class="chart__bar" style="--h:60%;--delay:.05s"></div>
+            <div class="chart__bar" style="--h:52%;--delay:.1s"></div>
+            <div class="chart__bar" style="--h:75%;--delay:.15s"></div>
+            <div class="chart__bar" style="--h:68%;--delay:.2s"></div>
+            <div class="chart__bar" style="--h:82%;--delay:.25s"></div>
+            <div class="chart__bar chart__bar--active" style="--h:96%;--delay:.3s"></div>
+          </div>
+          <div class="chart__value">R$ 127.840</div>
+          <div class="chart__label">Outubro 2025</div>
+        </div>
+        <div class="hero__card-metrics">
+          <div class="metric">
+            <span class="metric__label">Pedidos delivery</span>
+            <span class="metric__val metric__val--up">+212</span>
+          </div>
+          <div class="metric">
+            <span class="metric__label">Ticket médio</span>
+            <span class="metric__val">R$ 89</span>
+          </div>
+          <div class="metric">
+            <span class="metric__label">iFood depedência</span>
+            <span class="metric__val metric__val--down">-67%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating badge -->
+      <div class="hero__float hero__float--1">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#F5B731" stroke="#F5B731" stroke-width="1"/></svg>
+        600% crescimento
+      </div>
+      <div class="hero__float hero__float--2">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#F5B731" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Retorno em 90 dias
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="hero__scroll">
+    <span>role para baixo</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     MARQUEE — CLIENTES
+════════════════════════════════════════════ -->
+<section class="marquee-section" id="clientes">
+  <div class="marquee-label">Restaurantes que já escalamos</div>
+  <div class="marquee-track">
+    <div class="marquee-inner">
+      <!-- Repeated twice for seamless loop -->
+      <div class="marquee-item">Pizzaria San Giussepe</div>
+      <div class="marquee-item">Burger Bros</div>
+      <div class="marquee-item">MilkyMoo</div>
+      <div class="marquee-item">Nonno Peppe</div>
+      <div class="marquee-item">Nova Jaragua</div>
+      <div class="marquee-item">Pedaço da Pizza</div>
+      <div class="marquee-item">Massas In Box</div>
+      <div class="marquee-item">LAVI</div>
+      <div class="marquee-item">Peds Burguer</div>
+      <div class="marquee-item">Pizzaria San Giussepe</div>
+      <div class="marquee-item">Burger Bros</div>
+      <div class="marquee-item">MilkyMoo</div>
+      <div class="marquee-item">Nonno Peppe</div>
+      <div class="marquee-item">Nova Jaragua</div>
+      <div class="marquee-item">Pedaço da Pizza</div>
+      <div class="marquee-item">Massas In Box</div>
+      <div class="marquee-item">LAVI</div>
+      <div class="marquee-item">Peds Burguer</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     AUTORIDADE — NÚMEROS
+════════════════════════════════════════════ -->
+<section class="numbers section" data-reveal>
+  <div class="container">
+    <div class="numbers__logo-watermark">
+      <img src="" data-asset="logoIcon" alt="" aria-hidden="true" width="64" height="64"/>
+    </div>
+    <div class="numbers__grid">
+      <div class="numbers__item" data-reveal data-delay="0">
+        <div class="numbers__big"><span class="counter" data-target="2000">0</span>+</div>
+        <p>restaurantes com resultados comprovados em 5 anos</p>
+      </div>
+      <div class="numbers__item" data-reveal data-delay="1">
+        <div class="numbers__big">R$<span class="counter" data-target="500">0</span>M+</div>
+        <p>em faturamento gerado para nossos clientes</p>
+      </div>
+      <div class="numbers__item" data-reveal data-delay="2">
+        <div class="numbers__big"><span class="counter" data-target="80">0</span>+</div>
+        <p>profissionais 100% presenciais na sua equipe</p>
+      </div>
+      <div class="numbers__item" data-reveal data-delay="3">
+        <div class="numbers__big"><span class="counter" data-target="600">0</span>%</div>
+        <p>de crescimento nos nossos melhores cases</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PROBLEMA / CONTEXTO
+════════════════════════════════════════════ -->
+<section class="problem section" id="problema">
+  <div class="container">
+    <div class="problem__grid">
+      <div class="problem__left" data-reveal>
+        <div class="section-tag">O problema real</div>
+        <h2 class="problem__headline">
+          Seu restaurante não precisa de mais seguidores.<br/>
+          <span class="text-gold">Precisa de mais pedidos.</span>
+        </h2>
+        <p class="problem__body">
+          A maioria dos donos de restaurante gasta tempo e dinheiro com posts que não vendem, depende do iFood para sobreviver e não sabe de onde vem o próximo cliente.
+        </p>
+        <a href="#como-funciona" class="btn btn--gold btn--md">Ver a solução</a>
+      </div>
+      <div class="problem__right" data-reveal data-delay="1">
+        <div class="pain-card">
+          <div class="pain-item pain-item--bad">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#ff4d4d" stroke-width="1.5"/><path d="M15 9l-6 6M9 9l6 6" stroke="#ff4d4d" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Dependência total do iFood para faturar
+          </div>
+          <div class="pain-item pain-item--bad">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#ff4d4d" stroke-width="1.5"/><path d="M15 9l-6 6M9 9l6 6" stroke="#ff4d4d" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Marketing sem dados, sem métricas, sem resultado
+          </div>
+          <div class="pain-item pain-item--bad">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#ff4d4d" stroke-width="1.5"/><path d="M15 9l-6 6M9 9l6 6" stroke="#ff4d4d" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Faturamento imprevisível mês a mês
+          </div>
+          <div class="pain-divider"></div>
+          <div class="pain-item pain-item--good">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#F5B731" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Canal próprio com clientes recorrentes
+          </div>
+          <div class="pain-item pain-item--good">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#F5B731" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Estratégia com ROI rastreado em tempo real
+          </div>
+          <div class="pain-item pain-item--good">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#F5B731" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Crescimento previsível todo mês
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     COMO FUNCIONA
+════════════════════════════════════════════ -->
+<section class="how section" id="como-funciona">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <div class="section-tag">O método Alpha</div>
+      <h2 class="section-title">Como seu restaurante passa de<br/><span class="text-gold">caótico a previsível</span></h2>
+    </div>
+
+    <div class="steps" data-reveal>
+      <div class="step" data-reveal data-delay="0">
+        <div class="step__number">01</div>
+        <div class="step__content">
+          <h3>Diagnóstico completo</h3>
+          <p>Auditamos seu marketing atual, canais de venda, ticket médio e gargalos de conversão. Sem achismo — só dados.</p>
+        </div>
+        <div class="step__icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="8" stroke="#F5B731" stroke-width="1.5"/><path d="M21 21l-4.35-4.35" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+
+      <div class="steps__connector" aria-hidden="true"></div>
+
+      <div class="step" data-reveal data-delay="1">
+        <div class="step__number">02</div>
+        <div class="step__content">
+          <h3>Estratégia personalizada</h3>
+          <p>Montamos um plano específico para o seu nicho — pizzaria, hamburgueria, churrascaria — com metas reais de faturamento.</p>
+        </div>
+        <div class="step__icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#F5B731" stroke-width="1.5"/><path d="M8 12h8M8 8h4M8 16h6" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+
+      <div class="steps__connector" aria-hidden="true"></div>
+
+      <div class="step" data-reveal data-delay="2">
+        <div class="step__number">03</div>
+        <div class="step__content">
+          <h3>Execução com time dedicado</h3>
+          <p>Gestores de tráfego, designers e especialistas em CRM trabalham full-time no seu restaurante. Você foca no produto.</p>
+        </div>
+        <div class="step__icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="#F5B731" stroke-width="1.5"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+
+      <div class="steps__connector" aria-hidden="true"></div>
+
+      <div class="step" data-reveal data-delay="3">
+        <div class="step__number">04</div>
+        <div class="step__content">
+          <h3>Resultados mensuráveis</h3>
+          <p>Relatórios semanais de pedidos, ROI de tráfego e crescimento do canal próprio. Você vê o dinheiro entrar.</p>
+        </div>
+        <div class="step__icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none"><path d="M3 17l4-4 4 4 4-8 4 4" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     BENEFÍCIOS — BENTO GRID
+════════════════════════════════════════════ -->
+<section class="benefits section" id="beneficios">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <div class="section-tag">O que entregamos</div>
+      <h2 class="section-title">Tudo que seu restaurante precisa<br/><span class="text-gold">para crescer de verdade</span></h2>
+    </div>
+
+    <div class="bento" data-reveal>
+      <div class="bento__card bento__card--wide" data-reveal data-delay="0">
+        <div class="bento__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Tráfego pago que gera pedidos</h3>
+        <p>Meta Ads e Google Ads otimizados especificamente para o setor de alimentação, com segmentação por bairro, horário e perfil de cliente.</p>
+        <div class="bento__card-stat">
+          <span>ROAS médio dos clientes Alpha</span>
+          <strong>4,7x</strong>
+        </div>
+      </div>
+
+      <div class="bento__card" data-reveal data-delay="1">
+        <div class="bento__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Disparo de mensagens inteligente</h3>
+        <p>WhatsApp e CRM automatizados para reconquistar clientes inativos e criar recorrência sem esforço manual.</p>
+      </div>
+
+      <div class="bento__card" data-reveal data-delay="2">
+        <div class="bento__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Cardápio digital que converte</h3>
+        <p>Design persuasivo com fotos profissionais e copy otimizado para aumentar o ticket médio por pedido.</p>
+      </div>
+
+      <div class="bento__card" data-reveal data-delay="1">
+        <div class="bento__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#F5B731" stroke-width="1.5"/><path d="M12 8v4l3 3" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Gestão do iFood</h3>
+        <p>Otimizamos seu perfil, campanhas internas e avaliações — enquanto construímos seu canal próprio para reduzir dependência.</p>
+      </div>
+
+      <div class="bento__card bento__card--dark" data-reveal data-delay="2">
+        <div class="bento__icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 19V6l12-3v13M9 19c0 1.1-.9 2-2 2s-2-.9-2-2 .9-2 2-2 2 .9 2 2zm12-3c0 1.1-.9 2-2 2s-2-.9-2-2 .9-2 2-2 2 .9 2 2z" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Produção de conteúdo</h3>
+        <p>Criativos para Instagram, TikTok e YouTube criados por designers especializados no setor gastronômico — não por freelancers genéricos.</p>
+        <div class="bento__card-stat">
+          <span>Plataformas cobertas</span>
+          <strong>5+</strong>
+        </div>
+      </div>
+
+      <div class="bento__card bento__card--wide bento__card--highlight" data-reveal data-delay="3">
+        <div class="bento__cta-content">
+          <div>
+            <h3>Seu restaurante não precisa de mais curtidas.</h3>
+            <p>Precisa de um sistema que transforma movimento em faturamento previsível. Isso é o que a Alpha entrega.</p>
+          </div>
+          <a href="#formulario" class="btn btn--gold btn--lg">Quero meu diagnóstico</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EQUIPE — CONTAINER SCROLL (21st.dev ContainerScroll)
+     rotateX: 20deg → 0deg | scale: 1.05 → 1 | translateY: 0 → -100px
+════════════════════════════════════════════ -->
+<section class="cs-section" id="estrutura">
+  <!--
+    cs-section   = 80rem tall scroll buffer (gives room for the effect)
+    cs-sticky     = position:sticky top:0, fills viewport height
+    cs-perspective = perspective:1000px wrapper (equivalent to Card's style)
+  -->
+  <div class="cs-sticky">
+    <div class="cs-perspective">
+
+      <!-- HEADER — translateY on scroll (ContainerScroll → Header) -->
+      <div class="cs-header" id="csHeader">
+        <div class="section-tag">Nossa equipe</div>
+        <h2 class="section-title cs-headline">
+          Não somos uma agência virtual.<br/>
+          <em class="text-gold">São 80+ pessoas</em><br/>
+          trabalhando pelo seu restaurante.
+        </h2>
+        <p class="cs-sub">
+          Enquanto você cozinha, nossa equipe multidisciplinar gerencia anúncios,
+          cria conteúdo, atende clientes e metrifica cada centavo investido.
+        </p>
+        <div class="cs-pills">
+          <span class="cs-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#F5B731" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Tráfego Pago
+          </span>
+          <span class="cs-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" stroke="#F5B731" stroke-width="1.8"/><path d="M8 10h8M8 14h5" stroke="#F5B731" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Design &amp; Conteúdo
+          </span>
+          <span class="cs-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="#F5B731" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            CRM &amp; Automação
+          </span>
+          <span class="cs-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" stroke="#F5B731" stroke-width="1.8" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="#F5B731" stroke-width="1.8"/></svg>
+            Estratégia
+          </span>
+          <span class="cs-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M3 17l4-4 4 4 4-8 4 4" stroke="#F5B731" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Metrificação
+          </span>
+          <span class="cs-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#F5B731" stroke-width="1.8"/><path d="M12 8v4l3 3" stroke="#F5B731" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Atendimento
+          </span>
+        </div>
+      </div>
+
+      <!-- CARD — rotateX + scale on scroll (ContainerScroll → Card) -->
+      <div class="cs-card-wrap">
+        <div class="cs-card" id="csCard">
+          <!-- border-4 border-[#6C6C6C] bg-[#222222] rounded-[30px] — fiel ao 21st.dev -->
+          <div class="cs-card-inner">
+
+            <!-- Team photo full bleed -->
+            <img
+              src="" data-asset="teamPhoto"
+              alt="Equipe Alpha Assessoria — mais de 80 profissionais presenciais"
+              class="cs-team-photo"
+            />
+
+            <!-- Gradient overlay bottom -->
+            <div class="cs-photo-overlay"></div>
+
+            <!-- ── Floating stat chips ── -->
+            <!-- Top-left: live indicator -->
+            <div class="cs-chip cs-chip--tl">
+              <span class="status-dot status-dot--live"></span>
+              <div class="cs-chip-text">
+                <strong>80+</strong>
+                <span>profissionais ativos agora</span>
+              </div>
+            </div>
+
+            <!-- Top-right: Alpha logo + 100% presencial -->
+            <div class="cs-chip cs-chip--tr">
+              <img src="" data-asset="logoMark" alt="Alpha" width="26" height="26" class="cs-chip-logo"/>
+              <div class="cs-chip-text">
+                <strong>100% presencial</strong>
+                <span>São Paulo, SP</span>
+              </div>
+            </div>
+
+            <!-- Bottom-left: team status -->
+            <div class="cs-chip cs-chip--bl cs-chip--rows">
+              <div class="cs-chip-row">
+                <span class="cs-dot cs-dot--on"></span>
+                <span>Tráfego</span>
+                <b>24 campanhas</b>
+              </div>
+              <div class="cs-chip-row">
+                <span class="cs-dot cs-dot--on"></span>
+                <span>Design</span>
+                <b>8 peças</b>
+              </div>
+              <div class="cs-chip-row">
+                <span class="cs-dot cs-dot--on"></span>
+                <span>CRM</span>
+                <b>1.2k msgs hoje</b>
+              </div>
+            </div>
+
+            <!-- Bottom-right: quote -->
+            <div class="cs-chip cs-chip--br cs-chip--quote">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z" fill="rgba(245,183,49,.15)" stroke="#F5B731" stroke-width="1.2"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z" fill="rgba(245,183,49,.15)" stroke="#F5B731" stroke-width="1.2"/></svg>
+              <span>Nada de empresa virtual.</span>
+            </div>
+
+          </div><!-- /cs-card-inner -->
+        </div><!-- /cs-card -->
+      </div><!-- /cs-card-wrap -->
+
+    </div><!-- /cs-perspective -->
+  </div><!-- /cs-sticky -->
+</section><!-- /cs-section -->
+
+<!-- ═══════════════════════════════════════════
+     DEPOIMENTOS
+════════════════════════════════════════════ -->
+<section class="testimonials section" id="depoimentos">
+  <div class="container">
+    <div class="section-header" data-reveal>
+      <div class="section-tag">Cases reais</div>
+      <h2 class="section-title">Quem já <span class="text-gold">virou a chave</span></h2>
+    </div>
+
+    <div class="testimonials__grid" data-reveal>
+      <div class="tcard" data-reveal data-delay="0">
+        <div class="tcard__header">
+          <div class="tcard__avatar">G</div>
+          <div>
+            <strong>Gaúcho</strong>
+            <span>San Giuseppe Pizzaria</span>
+          </div>
+          <div class="tcard__result">+480%</div>
+        </div>
+        <p>"Antes dependia 100% do iFood. Hoje tenho canal próprio com mais de 3.000 clientes cadastrados. O time da Alpha foi fundamental nessa virada."</p>
+        <div class="tcard__tag">Pizzaria · São Paulo</div>
+      </div>
+
+      <div class="tcard tcard--featured" data-reveal data-delay="1">
+        <div class="tcard__header">
+          <div class="tcard__avatar" style="background:#F5B731;color:#0a0a0a">A</div>
+          <div>
+            <strong>Alessandro</strong>
+            <span>Churrascaria Premium</span>
+          </div>
+          <div class="tcard__result">+600%</div>
+        </div>
+        <p>"Em 8 meses saímos de R$ 45 mil para R$ 287 mil mensais. Hoje o restaurante é referência na cidade e a fila de espera é de 2 semanas."</p>
+        <div class="tcard__tag">Churrascaria · Porto Alegre</div>
+      </div>
+
+      <div class="tcard" data-reveal data-delay="2">
+        <div class="tcard__header">
+          <div class="tcard__avatar">M</div>
+          <div>
+            <strong>Marina</strong>
+            <span>Cafeteria Artesanal</span>
+          </div>
+          <div class="tcard__result">+210%</div>
+        </div>
+        <p>"Eu achava que marketing era só post bonito. A Alpha me mostrou que existe ciência por trás de cada venda. Triplicamos o movimento no salão."</p>
+        <div class="tcard__tag">Cafeteria · Curitiba</div>
+      </div>
+    </div>
+
+    <div class="testimonials__cta" data-reveal>
+      <a href="#formulario" class="btn btn--gold btn--lg">Quero ser o próximo case</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     OBJEÇÕES — FAQ
+════════════════════════════════════════════ -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="faq__grid">
+      <div class="faq__left" data-reveal>
+        <div class="section-tag">Dúvidas comuns</div>
+        <h2 class="section-title">
+          Já tivemos resultados ruins<br/>com agências.<br/>
+          <span class="text-gold">Por que a Alpha seria diferente?</span>
+        </h2>
+        <p>A maioria das agências vende pacotes genéricos. A Alpha só trabalha com restaurantes — e só aceita clientes quando consegue garantir resultado.</p>
+      </div>
+      <div class="faq__right" data-reveal data-delay="1">
+        <div class="faq__items">
+          <details class="faq__item">
+            <summary>Qual o investimento mínimo para trabalhar com a Alpha?</summary>
+            <p>Trabalhamos com restaurantes a partir de R$ 4.000/mês em assessoria. O investimento em mídia paga é adicional e definido no diagnóstico.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Em quanto tempo começo a ver resultados?</summary>
+            <p>Os primeiros resultados aparecem nas primeiras 4 semanas. Crescimento sólido e previsível começa a se consolidar a partir do 3º mês.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Funciona para restaurante pequeno ou só para grandes?</summary>
+            <p>Funciona para restaurantes a partir de R$ 30 mil mensais de faturamento. Nosso processo foi desenhado para escalar negócios em estágio de crescimento.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Posso cancelar quando quiser?</summary>
+            <p>Sim. Não trabalhamos com contratos longos de fidelidade forçada. Ficamos pela qualidade do resultado, não por cláusula.</p>
+          </details>
+          <details class="faq__item">
+            <summary>A Alpha trabalha com qual tipo de restaurante?</summary>
+            <p>Pizzarias, hamburguerias, churrascarias, japonês, italiano, cafeterias, açaiteria, gastrobar e mais. Qualquer negócio de alimentação que queira crescer.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FORMULÁRIO
+════════════════════════════════════════════ -->
+<section class="form-section section" id="formulario">
+  <div class="form-section__bg"></div>
+  <div class="container">
+    <div class="form-wrapper" data-reveal>
+      <div class="form-content">
+        <div class="section-tag">Vagas limitadas</div>
+        <h2 class="form-title">
+          Seu restaurante pode ser<br/>
+          <span class="text-gold">o próximo case da Alpha.</span>
+        </h2>
+        <p class="form-subtitle">Preencha o formulário e um especialista entra em contato em até 8 horas.</p>
+        <div class="form-trust">
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#F5B731" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            Dados 100% seguros
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#F5B731" stroke-width="1.5"/><path d="M12 8v4l3 3" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Retorno em até 8h
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#F5B731"/></svg>
+            Sem compromisso
+          </div>
+        </div>
+      </div>
+
+      <form class="alpha-form" id="alphaForm" novalidate>
+        <div class="form__logo-stamp">
+          <img src="" data-asset="logoMark" alt="Alpha Assessoria" width="36" height="36"/>
+          <span>assessorialpha.com</span>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" required/>
+            <span class="form-error" id="nomeError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required/>
+            <span class="form-error" id="emailError"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="telefone">WhatsApp</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999" required/>
+            <span class="form-error" id="telefoneError"></span>
+          </div>
+          <div class="form-group">
+            <label for="empresa">Nome do restaurante</label>
+            <input type="text" id="empresa" name="empresa" placeholder="Nome do seu restaurante" required/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="segmento">Segmento</label>
+            <select id="segmento" name="segmento" required>
+              <option value="" disabled selected>Qual o seu segmento?</option>
+              <option>Pizzaria</option>
+              <option>Hamburgueria</option>
+              <option>Churrascaria / Steakhouse</option>
+              <option>Restaurante Japonês</option>
+              <option>Restaurante Italiano</option>
+              <option>Comida Brasileira</option>
+              <option>Cafeteria</option>
+              <option>Açaí / Sorveteria</option>
+              <option>Gastrobar</option>
+              <option>Doceria</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="faturamento">Faturamento mensal</label>
+            <select id="faturamento" name="faturamento" required>
+              <option value="" disabled selected>Selecionar</option>
+              <option>Até R$ 30 mil</option>
+              <option>R$ 30 mil – R$ 80 mil</option>
+              <option>R$ 80 mil – R$ 150 mil</option>
+              <option>R$ 150 mil – R$ 400 mil</option>
+              <option>R$ 400 mil – R$ 1 milhão</option>
+              <option>Mais de R$ 1 milhão</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Você investiria R$ 4.000/mês para vender mais?</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="investimento" value="sim" required/>
+              <span>Sim, quero crescer</span>
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="investimento" value="nao"/>
+              <span>Ainda não tenho certeza</span>
+            </label>
+          </div>
+        </div>
+        <button type="submit" class="btn btn--gold btn--full btn--lg" id="submitBtn">
+          <span id="btnText">Quero meu diagnóstico gratuito</span>
+          <span id="btnLoader" class="btn-loader" style="display:none">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" class="spin"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" stroke-dasharray="60" stroke-dashoffset="20"/></svg>
+          </span>
+        </button>
+        <p class="form-disclaimer">Ao enviar, você concorda com nossa política de privacidade. Nenhum spam.</p>
+
+        <!-- Success State -->
+        <div class="form-success" id="formSuccess" style="display:none">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#F5B731" stroke-width="1.5"/><path d="M8 12l3 3 5-5" stroke="#F5B731" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Cadastro recebido!</h3>
+          <p>Um especialista da Alpha entra em contato com você em até 8 horas. Fique de olho no WhatsApp.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CTA FINAL
+════════════════════════════════════════════ -->
+<section class="final-cta section">
+  <div class="container">
+    <div class="final-cta__inner" data-reveal>
+      <div class="final-cta__bg-text" aria-hidden="true">ALPHA</div>
+      <div class="final-cta__logo-icon">
+        <img src="" data-asset="logoIcon" alt="Alpha Assessoria" width="72" height="72"/>
+      </div>
+      <p class="final-cta__eyebrow">Vagas abertas para novos clientes</p>
+      <h2 class="final-cta__headline">
+        O seu restaurante pode ser<br/>
+        <span class="text-gold">a referência da sua cidade.</span>
+      </h2>
+      <p class="final-cta__sub">
+        Não porque a gente promete. Porque já fizemos isso com mais de 2.000 restaurantes.
+      </p>
+      <a href="#formulario" class="btn btn--gold btn--xl">
+        Agendar diagnóstico gratuito
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <p class="final-cta__note">Resposta em até 8 horas · Sem compromisso · 100% gratuito</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">
+          <img src="" data-asset="logoFull" alt="Alpha Assessoria" class="nav__logo-img footer__logo-img" width="160" height="44"/>
+        </a>
+        <p>A maior assessoria de marketing para restaurantes da América Latina.</p>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/assessorialpha/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@AssessoriaAlphaDeMarketing" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20.06 12 20.06 12 20.06s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" stroke="currentColor" stroke-width="1.5"/><polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@assessorialpha" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <strong>Serviços</strong>
+        <a href="#">Tráfego Pago</a>
+        <a href="#">Gestão de iFood</a>
+        <a href="#">Conteúdo</a>
+        <a href="#">CRM e Automação</a>
+      </div>
+      <div class="footer__col">
+        <strong>Empresa</strong>
+        <a href="#">Sobre a Alpha</a>
+        <a href="#">Cases</a>
+        <a href="#">Franquia</a>
+        <a href="#">Contato</a>
+      </div>
+      <div class="footer__col">
+        <strong>Contato</strong>
+        <a href="tel:08006086249">0800 608 6249</a>
+        <a href="https://wa.me/55" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://central-de-atendimento.assessorialpha.com" target="_blank" rel="noopener">Central de atendimento</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>2025 © Assessoria Alpha · CNPJ 48.684.183/0001-38</span>
+      <span>Todos os direitos reservados</span>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY CTA -->
+<div class="sticky-cta" id="stickyCta">
+  <a href="#formulario" class="btn btn--gold">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6.28 6.28l.97-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.5"/></svg>
+    Agendar reunião
+  </a>
+</div>
+
+<script src="assets.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
